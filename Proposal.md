@@ -26,7 +26,7 @@ Grow and Divide is a clone of Agar.io. Players are cells and must eat to grow. T
 
 
 ## Wire Frame
-
+![alt text](https://github.com/wrightet/grow_and_divide/blob/master/assests/Screen%20Shot%202020-01-27%20at%201.56.44%20PM.png "wireframe")
 
 
 ## Technologies used
